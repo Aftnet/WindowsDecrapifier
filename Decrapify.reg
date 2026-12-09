@@ -387,6 +387,12 @@ Windows Registry Editor Version 5.00
 "AllowSuggestedAppsInWindowsInkWorkspace"=dword:00000000
 
 
+; Enable new Run Window
+; from https://www.thewindowsclub.com/enable-new-run-dialog-in-windows-11
+
+[HKEY_CURRENT_USER\Software\Microsoft\Windows\CurrentVersion\Explorer\Advanced\TaskbarDeveloperSettings]
+"Run"=dword:00000001
+
 ; Firefox
 ; from https://github.com/mozilla/policy-templates/blob/master/windows/firefox.admx
 
